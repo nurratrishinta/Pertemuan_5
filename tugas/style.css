@@ -1,0 +1,50 @@
+ * {
+    padding:0;
+    margin: 0;
+    font-family: "poppins",sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family:"Montserrat";
+}
+
+.navbar{
+    background-color: #f6a1fe;
+}
+
+section {   
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0% 8%;
+}
+
+section:nth-child(even) {
+ background-color: #e791ef;
+}
+
+.btn-circle {
+    border-radius: 100%;
+}
+.list-link {
+    list-style-type: none;
+    padding: 0%;
+}
+
+.list-link a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+footer {
+    height: 50vh;
+    width: 100%;
+    background-color:#eb5ecf;
+    padding: 5rem; 
+}
